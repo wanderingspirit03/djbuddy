@@ -1,0 +1,11 @@
+
+> @djbuddy/web@1.0.0 build
+> next build
+
+ ⚠ Invalid next.config.js options detected: 
+ ⚠     Unrecognized key(s) in object: 'transpilePackages' at "experimental"
+ ⚠ See more info here: https://nextjs.org/docs/messages/invalid-next-config
+ ⚠ `transpilePackages` has been moved out of `experimental`. Please update your next.config.js file accordingly.
+  ▲ Next.js 14.2.32
+
+   Creating an optimized production build ...

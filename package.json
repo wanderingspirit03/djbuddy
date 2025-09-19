@@ -1,0 +1,43 @@
+{
+  "name": "djbuddy",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An AI-powered music creation companion that guides users through electronic music production",
+  "keywords": ["music", "ai", "production", "elevenlabs", "audio"],
+  "license": "MIT",
+  "workspaces": [
+    "apps/*",
+    "servers/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev --parallel",
+    "dev:web": "turbo run dev --filter=web",
+    "dev:server": "turbo run dev --filter=mcp-server",
+    "configure:agent": "node scripts/configure-elevenlabs-agent.cjs",
+    "test:mcp-tools": "node scripts/test-mcp-tools.cjs",
+    "lint": "turbo run lint",
+    "lint:fix": "turbo run lint:fix",
+    "type-check": "turbo run type-check",
+    "test": "turbo run test",
+    "test:unit": "turbo run test:unit",
+    "test:integration": "turbo run test:integration",
+    "test:e2e": "turbo run test:e2e",
+    "test:audio": "turbo run test:audio",
+    "clean": "turbo run clean && rm -rf node_modules",
+    "start": "turbo run start"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "eslint": "^8.56.0",
+    "prettier": "^3.1.1",
+    "turbo": "^1.11.2",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  },
+  "packageManager": "npm@8.19.2"
+}

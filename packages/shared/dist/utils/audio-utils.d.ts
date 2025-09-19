@@ -1,0 +1,13 @@
+import { AudioSlot } from '../types/audio';
+export declare const calculateBarDuration: (bpm: number) => number;
+export declare const calculateBarPosition: (currentTime: number, bpm: number, startTime?: number) => number;
+export declare const calculateNextBarTime: (currentTime: number, bpm: number, startTime?: number) => number;
+export declare const scheduleAtBarBoundary: (targetBar: number, bpm: number, startTime?: number) => number;
+export declare const formatTime: (milliseconds: number) => string;
+export declare const formatBpm: (bpm: number) => string;
+export declare const getSlotDisplayName: (slot: AudioSlot) => string;
+export declare const getSlotColor: (slot: AudioSlot) => string;
+export declare const normalizeVolume: (volume: number) => number;
+export declare const dbToLinear: (db: number) => number;
+export declare const linearToDb: (linear: number) => number;
+export declare const createCrossfadeCurve: (type: "linear" | "exponential" | "logarithmic", samples: number) => Float32Array;

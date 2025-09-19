@@ -1,0 +1,13 @@
+import { TeachingStep, SpeechQueueItem } from '../types/conversation';
+export declare const getTeachingStepOrder: () => TeachingStep[];
+export declare const getNextTeachingStep: (currentStep: TeachingStep) => TeachingStep | null;
+export declare const getPreviousTeachingStep: (currentStep: TeachingStep) => TeachingStep | null;
+export declare const getStepDisplayName: (step: TeachingStep) => string;
+export declare const getStepDescription: (step: TeachingStep) => string;
+export declare const getStepPrompts: (step: TeachingStep) => string[];
+export declare const getEducationalTips: (step: TeachingStep) => string[];
+export declare const createSpeechQueueItem: (text: string, options?: Partial<SpeechQueueItem>) => SpeechQueueItem;
+export declare const shouldPreventBargeIn: (currentStep: TeachingStep, isEducational: boolean) => boolean;
+export declare const calculateStepProgress: (currentStep: TeachingStep, completedActions: string[]) => number;
+export declare const generateConversationId: () => string;
+export declare const formatConversationDuration: (startTime: number, endTime?: number) => string;

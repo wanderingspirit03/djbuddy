@@ -1,0 +1,10 @@
+node_modules
+dist
+.next
+coverage
+*.min.js
+*.min.css
+*.log
+.env
+.env.local
+.env.*.local
