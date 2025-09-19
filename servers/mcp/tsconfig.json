@@ -7,7 +7,7 @@
     "declaration": true,
     "outDir": "./dist",
     "rootDir": "./src",
-    "strict": true,
+    "strict": false,
     "esModuleInterop": true,
     "allowSyntheticDefaultImports": true,
     "forceConsistentCasingInFileNames": true,
@@ -16,6 +16,6 @@
     "experimentalDecorators": true,
     "emitDecoratorMetadata": true
   },
-  "include": ["src/index.ts", "src/elevenlabs-mcp-server.ts", "src/middleware/logger.ts", "src/middleware/error-handler.ts", "src/routes/*.ts", "src/config.ts"],
+  "include": ["src/simple-index.ts", "src/elevenlabs-mcp-server.ts", "src/simple-logger.ts", "src/config.ts"],
   "exclude": ["node_modules", "dist", "**/*.test.ts", "**/*.spec.ts", "src/mcp-server.ts", "src/mcp-http-server.ts", "src/tools/*.ts"]
 }

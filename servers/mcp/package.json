@@ -9,7 +9,6 @@
     "dev": "tsx watch src/simple-index.ts",
     "start": "node dist/simple-index.js",
     "postinstall": "npm run build",
-    "railway:start": "npm run build && npm start",
     "lint": "eslint src --ext .ts",
     "lint:fix": "eslint src --ext .ts --fix",
     "type-check": "tsc --noEmit",
